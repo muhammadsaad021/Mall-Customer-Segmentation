@@ -70,7 +70,7 @@ Clustering customers based on their behavior helps businesses:
 - scikit-learn
 - seaborn
 - matplotlib
-
+- Google Colab (recommended)
 ---
 
 ## 📜 License
